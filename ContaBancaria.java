@@ -3,8 +3,7 @@ public class ContaBancaria {
     private String titular;
     private double saldo;
     private double limiteSaque;
-
-    // Getters
+    
     public String getTitular() {
         return titular;
     }
@@ -16,8 +15,6 @@ public class ContaBancaria {
     public double getLimiteSaque() {
         return limiteSaque;
     }
-
-    // Setters
     public void setTitular(String titular) {
         if (titular == null || titular.isEmpty()) {
             System.out.println("Nome inválido");
@@ -33,8 +30,6 @@ public class ContaBancaria {
             this.limiteSaque = limiteSaque;
         }
     }
-
-    // Métodos
     public void depositar(double valor) {
         if (valor <= 0) {
             System.out.println("Valor de depósito inválido");
@@ -42,7 +37,6 @@ public class ContaBancaria {
             saldo = saldo + valor;
         }
     }
-
     public void sacar(double valor) {
         if (valor <= 0) {
             System.out.println("Valor inválido");
@@ -56,7 +50,6 @@ public class ContaBancaria {
         }
     }
 
-    // Desafio extra
     public void exibirDados() {
         System.out.println("Titular: " + titular);
         System.out.println("Saldo: " + saldo);
